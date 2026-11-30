@@ -20,23 +20,23 @@ def main():
     print("Sorted names:", sort_names(names))
     print("Upper case:", to_upper(names))
 
-‏# Written by: Ranassaa (task 2)
-‏def search_name(names, name):
-‏    for n in names:
-‏        if n == name:
-‏            return True
-‏    return False
+# Written by: Ranassaa (task 2)
+def search_name(names, name):
+    for n in names:
+        if n == name:
+            return True
+    return False
 
-‏# Written by: Tala almuhana (task 3)
-‏def sort_names(names):
-‏    sorted_list = sorted(names)
-‏    return sorted_list
+# Written by: Tala almuhana (task 3)
+def sort_names(names):
+    sorted_list = sorted(names)
+    return sorted_list
 
-‏# Written by: Jana aldawood (task 6)
-‏def to_upper(names):
-‏    result = []
-‏    for name in names:
-‏        result.append(name.upper())
-‏    return result
+# Written by: Jana aldawood (task 6)
+def to_upper(names):
+    result = []
+    for name in names:
+        result.append(name.upper())
+    return result
 
-‏main()
+main()
