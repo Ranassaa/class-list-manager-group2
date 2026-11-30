@@ -17,11 +17,17 @@ def main():
     # Each student calls her function here, for example:
     print("Number of names:", count_names(names))
     print("Is Lama in the list?", search_name(names, "Lama"))
+    print("Sorted names:", sort_names(names))
 # Written by: Ranassaa (task 2)
 def search_name(names, name):
     for n in names:
         if n == name:
             return True
+# Written by: Tala almuhana (task 3)
+def sort_names(names):
+    sorted_list = sorted(names)
+    return sorted_list
+    
     return False
 
 main()
