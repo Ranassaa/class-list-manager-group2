@@ -9,7 +9,7 @@ A Python program that manages a class list using lists and strings.
 | Tala almuhana | to_upper |
 
 print("Sorted names:", sort_names(names))
-# Written by: YourName (task 3)
+# Written by: Tala Almuhana (task 3)
 def sort_names(names):
     sorted_list = sorted(names)
     return sorted_list
